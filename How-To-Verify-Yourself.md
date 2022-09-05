@@ -1,7 +1,7 @@
 # Why Verification Is Good
 Verification isn't required to be in the guild, but its purpose is to prevent identity theft. Connect Discord identity to your account on devRant by following a simple procedure, so everybody is clear that there is no imposter that uses one another's name.
 
-⚠️ - While the procedure remains the same instead of typing out `*verify` use the slash command `/verify`, as required by Discord API v13
+⚠️ - While the procedure remains the same, instead of typing out `*verify` use the slash command `/verify`, as required by Discord API v13
 
 # Great! What is the procedure?
 1. Make sure your **display name** (server nickname or Discord username) matches one on devRant.
